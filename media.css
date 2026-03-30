@@ -1,0 +1,12 @@
+@media only screen and (max-width:992px) {
+    .navbar .container .collapse .btn {
+        margin: 5px 0 5px 0;
+        margin-left: 0 !important;
+    }
+}
+
+@media only screen and (max-width:576px) {
+    .py-5 .container .row .details {
+        margin: 0;
+    }
+}

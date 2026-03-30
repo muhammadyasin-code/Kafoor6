@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kafoor</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <!-- CDN Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="top-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <a href="#" class="text-decoration-none me-3">My Account</a>
+                        <a href="#" class="text-decoration-none">Wishlist</a>
+                    </div>
+                    <div class="col text-end">
+                        <a href="login.html" class="text-decoration-none">Login</a>
+                        <a href="sign-up.html" class="text-decoration-none ms-3">Register</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- NavBar -->
+        <nav class="navbar navbar-expand-lg py-0">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="images/logo.jpg" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="product.html">Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="product-details.html">Product-details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" href="sign-up.html">Signup</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="login.html">Login</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="faq.html">FAQ</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" style="color: yellow;" type="submit">Search</button>
+                    </form>
+                    <button class="btn btn-outline-success ms-1" style="color: yellow;" type="submit">Add to Cart</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Breadcrumb -->
+    <div class="container py-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb text-light">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item" aria-current="page">Signup</li>
+            </ol>
+        </nav>
+    </div>
+    <!-- Sign-up Form -->
+    <section class="signup-form">
+        <div class="container">
+            <form>
+                <div class="m-4">
+                    <label for="exampleInputName" class="form-label">First Name</label>
+                    <input type="text" class="form-control" id="exampleInputName" aria-describedby="">
+                </div>
+                <div class="m-4">
+                    <label for="exampleInputName" class="form-label">Last Name</label>
+                    <input type="text" class="form-control" id="exampleInputName" aria-describedby="">
+                </div>
+                <div class="m-4">
+                    <label for="examplePhone" class="form-label">Type Your Contact Number</label>
+                    <input type="number" class="form-control" id="exampleInputNumber" aria-describedby="">
+                </div>
+                <div class="m-4">
+                    <label for="exampleInputEmail1" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="">
+                    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                </div>
+                <div class="m-4">
+                    <label for="exampleInputUserName" class="form-label">User Name</label>
+                    <input type="text" class="form-control" id="exampleInputUserName">
+                </div>
+                <div class="m-4">
+                    <label for="exampleInputPassword1" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1">
+                </div>
+                <button type="submit" class="btn btn-outline-success" onclick=showPopUp(); style="color: yellow;">Submit</button>
+            </form>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <section class="mb-4 text-center">
+            <!-- Facebook -->
+            <a class="btn btn-outline-success btn-floating m-1" href="#!" role="button" style="color: yellow;"><i
+                    class="fab fa-facebook-f"></i></a>
+            <!-- Instagram -->
+            <a class="btn btn-outline-success btn-floating m-1" href="#!" role="button" style="color: yellow;"><i
+                    class="fab fa-instagram"></i></a>
+        </section>
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link px-2">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="product.html" class="nav-link px-2">Product</a>
+            </li>
+            <li class="nav-item">
+                <a href="product-details.html" class="nav-link px-2">Product-details</a>
+            </li>
+            <li class="nav-item">
+                <a href="sign-up.html" class="nav-link px-2 active text-light">Signup</a></li>
+            <li class="nav-item">
+                <a href="login.html" class="nav-link px-2">Login</a>
+            </li>
+            <li class="nav-item">
+                <a href="faq.html" class="nav-link px-2">FAQ</a>
+            </li>
+        </ul>
+        <div class="container text-center text-light">
+            <p class="m-0">@Copyright 2025 <a href="index.html">Kafoor</a>, All Rights Reserved.</p>
+            <p id="hijri" class="text-center m-0" style="color: yellow;"></p>
+        </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="custom.js"></script>
+</body>
+
+</html>

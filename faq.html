@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kafoor</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <!-- CDN Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <div class="top-header">
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <a href="#" class="text-decoration-none me-3">My Account</a>
+                        <a href="#" class="text-decoration-none">Wishlist</a>
+                    </div>
+                    <div class="col text-end">
+                        <a href="login.html" class="text-decoration-none">Login</a>
+                        <a href="sign-up.html" class="text-decoration-none ms-3">Register</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- NavBar -->
+        <nav class="navbar navbar-expand-lg py-0">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="images/logo.jpg" alt=""></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="product.html">Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="product-details.html">Product-details</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sign-up.html">Signup</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="login.html">Login</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active text-light" href="faq.html">FAQ</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                        <button class="btn btn-outline-success" style="color: yellow;" type="submit">Search</button>
+                    </form>
+                    <button class="btn btn-outline-success ms-1" style="color: yellow;" type="submit">Add to Cart</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Breadcrumb -->
+    <div class="container py-4">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb text-light">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item" aria-current="page">FAQ</li>
+            </ol>
+        </nav>
+    </div>
+    <!-- FAQ Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="faq">
+
+                <div class="question" onclick="toggleAnswer(0)">1. What is the difference between perfume oil and alcohol-based spray?</div>
+                <div class="answer">The Difference: Standard perfumes (EDP/EDT) use alcohol as a carrier to help the scent "project" or spray into the air. Perfume oils use a carrier oil (like Jojoba or Fractionated Coconut oil).
+Result: Oils stay closer to the skin and don't evaporate as quickly as alcohol-based sprays.</div>
+
+                <div class="question" onclick="toggleAnswer(1)">2. Does perfume oil last longer than spray perfume?</div>
+                <div class="answer">
+                    The Duration: Yes, generally. Because alcohol evaporates quickly, the scent of a spray can fade faster. Since oil is absorbed into the skin, it can last anywhere from 6 to 15 hours, providing a more intimate and consistent scent throughout the day.</div>
+
+                <div class="question" onclick="toggleAnswer(2)">3. How do I properly apply perfume oil?</div>
+                <div class="answer">
+                    The Technique: You don't spray it; you "dab" or "roll" it. Apply it to your pulse points—the wrists, behind the ears, the base of the throat, and inside the elbows. Your body heat slowly activates the oil, releasing the fragrance over time.</div>
+
+                <div class="question" onclick="toggleAnswer(3)">4. Is perfume oil safe for sensitive skin?</div>
+                <div class="answer">
+                    The Safety: Usually, yes. Many people find alcohol-based perfumes irritating or drying. Perfume oils are often alcohol-free, making them a better choice for sensitive skin. However, it is always recommended to do a small "patch test" on your wrist first.</div>
+
+                <div class="question" onclick="toggleAnswer(4)">5. Will perfume oil stain my clothes?</div>
+                <div class="answer">
+                    The Risk: Since it is oil-based, it can leave a greasy mark on certain fabrics (like silk or light cotton). It is best to apply the oil directly to your skin and let it absorb for a minute before getting dressed.</div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <section class="mb-4 text-center">
+            <!-- Facebook -->
+            <a class="btn btn-outline-success btn-floating m-1" href="#!" role="button" style="color: yellow;"><i
+                    class="fab fa-facebook-f"></i></a>
+            <!-- Instagram -->
+            <a class="btn btn-outline-success btn-floating m-1" href="#!" role="button" style="color: yellow;"><i
+                    class="fab fa-instagram"></i></a>
+        </section>
+        <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+            <li class="nav-item">
+                <a href="index.html" class="nav-link px-2">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="product.html" class="nav-link px-2">Product</a>
+            </li>
+            <li class="nav-item">
+                <a href="product-details.html" class="nav-link px-2">Product-details</a>
+            </li>
+            <li class="nav-item">
+                <a href="sign-up.html" class="nav-link px-2">Signup</a></li>
+            <li class="nav-item">
+                <a href="login.html" class="nav-link px-2">Login</a>
+            </li>
+            <li class="nav-item">
+                <a href="faq.html" class="nav-link px-2 active text-light">FAQ</a>
+            </li>
+        </ul>
+        <div class="container text-center text-light">
+            <p class="m-0">@Copyright 2025 <a href="index.html">Kafoor</a>, All Rights Reserved.</p>
+            <p id="hijri" class="text-center m-0" style="color: yellow;"></p>
+        </div>
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="custom.js"></script>
+</body>
+
+</html>
